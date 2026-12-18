@@ -1,0 +1,11 @@
+/* 表格不强制撑满，长表格可横向滚动 */
+.md-typeset table:not([class]) {
+  font-size: 0.72rem;
+}
+.md-typeset table:not([class]) th {
+  white-space: nowrap;
+}
+/* 中文正文行高稍大，阅读更舒适 */
+.md-typeset {
+  line-height: 1.75;
+}
