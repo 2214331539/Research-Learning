@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="一份由社区共建的科研入门指南：先给出认识科研的框架，再按学科填充内容。">
+        <meta name="description" content="一份由社区共建的开源科研入门与品味培养指南：先给出认识科研的框架，再按学科填充内容。">
       
       
       
@@ -78,7 +78,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#前言" class="md-skip">
+        <a href="#前言欢迎来到-research-自救指南" class="md-skip">
           跳转至
         </a>
       
@@ -570,7 +570,7 @@
   <span class="md-ellipsis">
     
   
-    技能、能力、品味、心态
+    常识、技能、能力、品味、心态
   
 
     
@@ -630,6 +630,8 @@
       
         
           
+        
+      
         
       
         
@@ -727,6 +729,34 @@
   
   
     <li class="md-nav__item">
+      <a href="general/taste-workshop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    品味刻意训练工坊
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="general/collaboration/" class="md-nav__link">
         
   
@@ -762,7 +792,7 @@
   <span class="md-ellipsis">
     
   
-    读博与人生
+    读博、抗压与人生
   
 
     
@@ -1395,10 +1425,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#这份指南有什么" class="md-nav__link">
+  <a href="#全书地图四大模块" class="md-nav__link">
     <span class="md-ellipsis">
       
-        这份指南有什么
+        全书地图：四大模块
       
     </span>
   </a>
@@ -1406,10 +1436,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#你可以怎么参与" class="md-nav__link">
+  <a href="#开源原则与使用约定" class="md-nav__link">
     <span class="md-ellipsis">
       
-        你可以怎么参与
+        开源原则与使用约定
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#不知道从哪开始" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        不知道从哪开始？
       
     </span>
   </a>
@@ -1449,27 +1490,61 @@
   
 
 
-<h1 id="前言">前言<a class="headerlink" href="#前言" title="Permanent link">&para;</a></h1>
-<p>很多人第一次做科研时都会卡住，而且往往说不清卡在哪里：不知道题目从哪来，不知道实验该先做什么，也不知道自己算不算「有科研 sense」。这份指南想帮你在导师给题之前，先把科研这件事看清楚。</p>
-<p>它参考了 <a href="https://csdiy.wiki/">CS 自学指南</a> 的做法：开源、可协作、持续更新。区别在于，CS 自学指南讲的是课程和工具，这里讲的是做研究本身。</p>
-<h2 id="这份指南有什么">这份指南有什么<a class="headerlink" href="#这份指南有什么" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong>一个总框架</strong>：把科研拆成产出、过程、能力、心态与环境四层，后面所有内容都挂在这个框架上。见 <a href="framework/">总框架</a>。</li>
-<li><strong>通用篇</strong>：品味、协作、读博与人生，这几件事在各个学科里大同小异。见 <a href="general/">通用篇</a>。</li>
-<li><strong>学科篇</strong>：学术常识、读论文、选题、实验、写作，这些和学科强相关，所以每个学科单独写一套。目前已完成 <a href="fields/cs-ai/">CS / AI / Data</a>，生物、化学、物理等学科的接口已经搭好，等待社区来写。见 <a href="fields/">学科总览</a>。</li>
-<li><strong>资料库</strong>：每个学科都有一份精选资料库，收录前辈写给新人的经典文章、课程和指南。</li>
-</ul>
-<h2 id="你可以怎么参与">你可以怎么参与<a class="headerlink" href="#你可以怎么参与" title="Permanent link">&para;</a></h2>
-<ul>
-<li>发现错误、失效链接或过时信息：提一个 <a href="https://github.com/2214331539/Research-Learning/issues/new/choose">勘误 issue</a></li>
-<li>推荐一篇好资料：提一个「资料推荐」issue</li>
-<li>想为自己的学科写一套内容：看 <a href="contribute/new-field/">新增一个学科</a>，然后认领</li>
-</ul>
-<p>详细规则见 <a href="contribute/">贡献指南</a>。</p>
-<div class="admonition note">
-<p class="admonition-title">说明</p>
-<p>科研是实践技能，读完这份指南不等于会做科研。这里的建议大多来自前辈的公开分享，具体到你的课题组，以导师和师兄师姐的做法为准。</p>
+<h1 id="前言欢迎来到-research-自救指南">前言：欢迎来到 Research 自救指南<a class="headerlink" href="#前言欢迎来到-research-自救指南" title="Permanent link">&para;</a></h1>
+<p>很多人第一次推开科研的大门，都会经历一种很难说出口的迷茫：论文读了几十篇，代码也跑过几个仓库，可一旦被问到「接下来做什么」「这个想法值不值得做」「怎样算有科研 sense」，脑子里还是空白一片。</p>
+<p>这种卡顿很少是因为不够努力，往往是因为<strong>从来没有人系统地教过「做研究」本身</strong>。大学课程教你解题，但题目是老师出好、且一定有标准答案的；科研恰恰相反——最难的不是解题，而是在一片没有路标的迷雾里，看清全貌、找准真问题、设计最便宜的验证实验，并在漫长的负反馈里稳住心神。</p>
+<p><strong>Research 自救指南</strong>希望成为你在导师给题之前（以及独自摸索的每一个低谷期里）手里的一张地图。它借鉴了 <a href="https://csdiy.wiki/">CS 自学指南（CSDIY）</a> 的开源协作理念：<strong>开源、可读、可查证、持续迭代</strong>。区别在于，CS 自学指南帮你打通课程与工程工具，这里专注打通<strong>科研全貌与科研品味（Research Taste）</strong>。</p>
+<div class="admonition tip">
+<p class="admonition-title">AI 时代为什么要专门写一套科研品味指南？</p>
+<p>大模型与 AI 编程工具正在让写代码、改格式、跑常规基线变得越来越便宜。当「执行」逐渐商品化，<strong>定义什么问题值得做、判断什么实验最能证伪假设、识别指标背后的幻觉</strong>——也就是科研能力与科研品味——反而成了研究者最核心的护城河。</p>
 </div>
+<hr />
+<h2 id="全书地图四大模块">全书地图：四大模块<a class="headerlink" href="#全书地图四大模块" title="Permanent link">&para;</a></h2>
+<div class="grid cards">
+<ul>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m7 17 3.2-6.8L17 7l-3.2 6.8zm5-5.9a.9.9 0 0 0-.9.9.9.9 0 0 0 .9.9.9.9 0 0 0 .9-.9.9.9 0 0 0-.9-.9M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 2a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8"/></svg></span> <strong>总框架：先建立坐标系</strong></p>
+<hr />
+<p>把科研拆成「产出、过程、能力、心态与环境」四层，并把最容易混淆的<strong>常识、技能、能力、品味、心态</strong>彻底拆开。卡住时，先用框架诊断自己卡在哪一层。</p>
+<p><a href="framework/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> 进入总框架</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11h3v2h-3zM1 11h3v2H1zM13 1v3h-2V1zM4.92 3.5l2.13 2.14-1.42 1.41L3.5 4.93zm12.03 2.13 2.12-2.13 1.43 1.43-2.13 2.12zM12 6a6 6 0 0 1 6 6c0 2.22-1.21 4.16-3 5.2V19a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1.8c-1.79-1.04-3-2.98-3-5.2a6 6 0 0 1 6-6m2 15v1a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1zm-3-3h2v-2.13c1.73-.44 3-2.01 3-3.87a4 4 0 0 0-4-4 4 4 0 0 0-4 4c0 1.86 1.27 3.43 3 3.87z"/></svg></span> <strong>通用篇：品味、协作与人生</strong></p>
+<hr />
+<p>探讨各学科共通的长期课题：科研品味如何训练、配套的<strong>品味刻意训练工坊</strong>、怎么与导师和合作者高效对齐，以及读博期间如何穿越迷雾与扛住压力。</p>
+<p><a href="general/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> 进入通用篇</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8 3a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2H3v2h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2v-2H8v-5a2 2 0 0 0-2-2 2 2 0 0 0 2-2V5h2V3m6 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3z"/></svg></span> <strong>学科篇：CS / AI / Data（已上线）</strong></p>
+<hr />
+<p>从顶会/顶刊与 CCF 常识，到读论文、选题、研究问题七格表、实验工程、写作与 Rebuttal，覆盖实证 AI、CS 系统与数据科学视角，并附 50+ 份精选资料库。</p>
+<p><a href="fields/cs-ai/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> 进入 CS / AI / Data 篇</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 14c-3.36 0-4.46 1.35-4.82 2.24C9.25 16.7 10 17.76 10 19a3 3 0 0 1-3 3 3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V7.83A2.99 2.99 0 0 1 4 5a3 3 0 0 1 3-3 3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83v5.29c.88-.65 2.16-1.12 4-1.12 2.67 0 3.56-1.34 3.85-2.23A3.01 3.01 0 0 1 14 7a3 3 0 0 1 3-3 3 3 0 0 1 3 3c0 1.34-.88 2.5-2.09 2.86C17.65 11.29 16.68 14 13 14m-6 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M7 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m10 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></svg></span> <strong>开放共建：跨学科扩展与开源规则</strong></p>
+<hr />
+<p>每个学科共享同一套六页接口，生物、化学、物理等学科位置已经留好。欢迎任何学科的研究者通过 Issue 和 PR 一起把它变成更好的开源手册。</p>
+<p><a href="contribute/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> 查看开源规则与贡献指南</a></p>
+</li>
+</ul>
+</div>
+<hr />
+<h2 id="开源原则与使用约定">开源原则与使用约定<a class="headerlink" href="#开源原则与使用约定" title="Permanent link">&para;</a></h2>
+<p>为了保证这份指南像优秀开源教材一样长期可信、清爽、无水文，我们把底线规则直接写在首页：</p>
+<ol>
+<li><strong>开源许可（CC BY-SA 4.0）</strong>：本站全部原创文字、图表与训练模板采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 协议发布。你可以自由转载、改编、翻译或用于课题组新人培训，只需<strong>保留署名与原项目链接，并以相同协议共享衍生作品</strong>。</li>
+<li><strong>版权红线与一手溯源</strong>：本站引用的外部论文、博客、课程和视频版权归原作者所有。全站坚持<strong>用自己的话讲透道理，不搬运付费书籍正文、闭源课程或大段原文</strong>；外部事实、数据和特定学者的观点一律标注原始出处链接。</li>
+<li><strong>AI 辅助与人工核验边界</strong>：允许维护者与贡献者使用 AI 工具辅助查证线索、润色表达和检查格式，但<strong>禁止直接粘贴未经人工核验的 AI 生成内容</strong>。所有链接、案例数字、论文结论和工具现状（例如 2025 年关闭的旧平台）均须经贡献者亲自核实。</li>
+<li><strong>中立与务实</strong>：客观呈现不同细分方向、评价体系（如 CCF / CSRankings）和人生路径（读博、就业、工业界 Lab）的利弊，不制造焦虑，不贬低任何高校、导师或研究方向。</li>
+<li><strong>非替代声明</strong>：科研是高度依赖实践的手艺，读完指南不等于会自动产出好研究。具体到你的实验室和毕业要求，请始终以导师、课题组实践和目标会议官网最新规则为准。</li>
+</ol>
+<p>完整的社区治理、写作规范与新增学科步骤，请参阅 <a href="contribute/">参与贡献与开源规则</a>。</p>
+<hr />
+<h2 id="不知道从哪开始">不知道从哪开始？<a class="headerlink" href="#不知道从哪开始" title="Permanent link">&para;</a></h2>
+<ul>
+<li>如果你是第一次打开本站，建议花 3 分钟看一遍 <a href="how-to-use/">本书使用指南</a>，按自己的阶段选一条最短路径。</li>
+<li>如果你已经遇到具体瓶颈（比如「读了两个月论文还是没想法」或「实验跑了一堆但写不出论文」），可以直接跳到 <a href="framework/">总框架：如何认识科研</a> 做一次分层诊断。</li>
+</ul>
 
 
 
@@ -1529,7 +1604,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 许可，引用的外部资料版权归原作者所有。
+      本站原创内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 开源许可，引用的外部资料版权归原作者所有。
     </div>
   
   
@@ -1565,11 +1640,13 @@
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.action.edit", "content.action.view", "content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "navigation.instant.progress", "toc.follow", "search.suggest", "search.highlight", "content.action.edit", "content.action.view", "content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
       <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>

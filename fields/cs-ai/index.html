@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="一份由社区共建的科研入门指南：先给出认识科研的框架，再按学科填充内容。">
+        <meta name="description" content="一份由社区共建的开源科研入门与品味培养指南：先给出认识科研的框架，再按学科填充内容。">
       
       
       
@@ -27,7 +27,7 @@
     
     
       
-        <title>CS / AI / Data - Research 自救指南</title>
+        <title>CS / AI / Data 学科篇 - Research 自救指南</title>
       
     
     
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cs--ai--data" class="md-skip">
+        <a href="#cs--ai--data-学科篇" class="md-skip">
           跳转至
         </a>
       
@@ -114,7 +114,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CS / AI / Data
+              CS / AI / Data 学科篇
             
           </span>
         </div>
@@ -567,7 +567,7 @@
   <span class="md-ellipsis">
     
   
-    技能、能力、品味、心态
+    常识、技能、能力、品味、心态
   
 
     
@@ -627,6 +627,8 @@
       
         
           
+        
+      
         
       
         
@@ -724,6 +726,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../general/taste-workshop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    品味刻意训练工坊
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../general/collaboration/" class="md-nav__link">
         
   
@@ -759,7 +789,7 @@
   <span class="md-ellipsis">
     
   
-    读博与人生
+    读博、抗压与人生
   
 
     
@@ -1395,6 +1425,36 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#先看懂你处在-cs--ai--data-的哪种研究文化" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        先看懂你处在 CS / AI / Data 的哪种「研究文化」
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#章节导航" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        章节导航
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -1426,48 +1486,94 @@
   
 
 
-<h1 id="cs--ai--data">CS / AI / Data<a class="headerlink" href="#cs--ai--data" title="Permanent link">&para;</a></h1>
-<p>本学科篇适用于计算机科学、人工智能、机器学习、数据科学等方向，内容偏向以实验为主的研究，比如 CV、NLP、ML 和数据挖掘。理论计算机和系统方向的同学也能用上大部分内容，但发表文化和实验方式有差异，欢迎补充。</p>
+<h1 id="cs--ai--data-学科篇">CS / AI / Data 学科篇<a class="headerlink" href="#cs--ai--data-学科篇" title="Permanent link">&para;</a></h1>
+<p>本学科篇面向<strong>计算机科学（CS）、人工智能（AI）与数据科学（Data）</strong>方向的初学者与研究生。它不假设你已经选定了细分赛道，而是先帮你看清这个学科内部的不同文化，再按真实研究流程逐章拆解：学术常识、读论文、选题、实验与工程、写作与审稿，并附一份 50+ 份高公认度一手资料库。</p>
+<h2 id="先看懂你处在-cs--ai--data-的哪种研究文化">先看懂你处在 CS / AI / Data 的哪种「研究文化」<a class="headerlink" href="#先看懂你处在-cs--ai--data-的哪种研究文化" title="Permanent link">&para;</a></h2>
+<p>同样叫「做 CS / AI / Data 科研」，不同细分方向的评价标尺、实验形态和「好品味」定义差异很大。新人最容易踩的坑，是拿某一子领域的习惯去误判另一个领域（例如用 AI 刷榜思维去评判系统论文，或用纯理论证明标准去否定实证发现）。</p>
+<table>
+<thead>
+<tr>
+<th>研究文化</th>
+<th>代表方向与顶会</th>
+<th>核心追求与验证方式</th>
+<th>什么是好品味</th>
+<th>什么是坏品味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>理论与算法文化</strong></td>
+<td>算法、复杂性、学习理论、密码学<br><em>(STOC, FOCS, SODA, COLT)</em></td>
+<td>数学严密性、紧上下界、优雅归约；靠定理证明验证</td>
+<td>提炼出极干净的数学抽象；给出出人意料却透彻的证明</td>
+<td>为了凑出一条定理而引入一堆脱离现实的人造假设</td>
+</tr>
+<tr>
+<td><strong>系统与数据基建文化</strong></td>
+<td>操作系统、分布式、体系结构、数据库、网络、MLSys<br><em>(SOSP, OSDI, SIGMOD, VLDB, SIGCOMM, MLSys)</em></td>
+<td>真实负载下的吞吐、延迟、容错与优雅抽象；靠真实系统与端到端评测验证</td>
+<td>切中真实生产或科研瓶颈；用简洁抽象换数量级提升（如包云岗强调的「从真系统沉淀真问题」）</td>
+<td>只在合成微基准上刷分；Donoho 批评的「为糟糕架构打补丁的权宜工程（Coping Skills）」</td>
+</tr>
+<tr>
+<td><strong>实证 AI 与数据科学文化</strong></td>
+<td>机器学习、大模型、CV、NLP、RL、数据挖掘、HCI<br><em>(NeurIPS, ICML, ICLR, CVPR, ACL, KDD, CHI)</em></td>
+<td>泛化能力、可缩放性、真实数据洞察与决策价值；靠对照实验、消融与真实评测验证</td>
+<td>顺应算力与数据长周期趋势；把 Breiman 的「解释机制」与「预测效果」结合；洞见清晰、简洁通用</td>
+<td>堆叠脆弱模块过拟合旧榜单；不看原始数据盲目炼丹；两年内必然被更大基座抹平的补丁工作</td>
+</tr>
+</tbody>
+</table>
+<p>本学科篇的正文案例偏向覆盖面最广的<strong>实证 AI 与数据研究</strong>，同时在各章关键处标注了系统、数据科学与理论方向的差异与对照。</p>
+<h2 id="章节导航">章节导航<a class="headerlink" href="#章节导航" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
 <th>章</th>
-<th>内容</th>
+<th>你会学到什么</th>
+<th>建议阅读时机</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><a href="00-academic-basics/">第 0 章 学术世界常识</a></td>
-<td>会议与期刊、CCF 目录、CSRankings、arXiv、OpenReview、审稿流程、作者顺序</td>
+<td>会议 vs 期刊、CCF 与 CSRankings 祛魅、CS/AI/Data 子领域顶会速查、arXiv、OpenReview、双盲审稿与署名惯例</td>
+<td>进组第一周</td>
 </tr>
 <tr>
 <td><a href="01-reading-papers/">第 1 章 读论文</a></td>
-<td>三遍阅读法、建立领域地图</td>
+<td>三遍阅读法与「五个 C」、搭领域地图、文献检索工具链、AI 辅助读论文的正确边界</td>
+<td>进组前一个月</td>
 </tr>
 <tr>
 <td><a href="02-research-questions/">第 2 章 选题与研究问题</a></td>
-<td>目标驱动、重要性与切入点、bit flip</td>
+<td>好题目的两个条件、三个入口、ResNet 与 NLI 完整案例、目标驱动与小项目如何兼顾</td>
+<td>找第一个课题时</td>
 </tr>
 <tr>
 <td><a href="02a-seven-grid/">研究问题七格表</a></td>
-<td>把一个研究问题拆成七个必须回答的问题，附完整示例</td>
+<td>把一个模糊想法逼成严密因果链的七个必答问题（附完整示例与空白模板）</td>
+<td>开题与写引言前</td>
 </tr>
 <tr>
 <td><a href="03-experiments/">第 3 章 实验与工程</a></td>
-<td>先做信息量最大的一步、复现、调参、实验记录</td>
+<td>最快速度减少不确定性、科研工具链、Karpathy 调参法、变量隔离排查、消融与实验日志</td>
+<td>动手跑实验时</td>
 </tr>
 <tr>
 <td><a href="04-writing/">第 4 章 写作、投稿与审稿</a></td>
-<td>先写再做、一篇一个核心想法、图 1、rebuttal</td>
+<td>先写再做、一个核心「ping」、图 1 视觉逻辑、Rebuttal 实操、投稿清单与学术演讲</td>
+<td>截稿前两个月</td>
 </tr>
 <tr>
 <td><a href="resources/">精选资料库</a></td>
-<td>约 30 份被广泛推荐的文章、课程和指南</td>
+<td>50+ 份按章节分类的高信噪比免费开源资料（含经典长文、公开课与热门自救指南）</td>
+<td>随时查阅</td>
 </tr>
 </tbody>
 </table>
 <p><strong>维护者：</strong> <a href="https://github.com/2214331539">@2214331539</a></p>
-<p><strong>状态：</strong> 初版完成</p>
+<p><strong>状态：</strong> 已上线（持续迭代，欢迎系统、理论与数据方向同行通过 PR 补充案例）</p>
 
 
 
@@ -1543,7 +1649,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 许可，引用的外部资料版权归原作者所有。
+      本站原创内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 开源许可，引用的外部资料版权归原作者所有。
     </div>
   
   
@@ -1579,11 +1685,13 @@
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.action.edit", "content.action.view", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "navigation.instant.progress", "toc.follow", "search.suggest", "search.highlight", "content.action.edit", "content.action.view", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>

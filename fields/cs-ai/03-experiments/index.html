@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="一份由社区共建的科研入门指南：先给出认识科研的框架，再按学科填充内容。">
+        <meta name="description" content="一份由社区共建的开源科研入门与品味培养指南：先给出认识科研的框架，再按学科填充内容。">
       
       
       
@@ -567,7 +567,7 @@
   <span class="md-ellipsis">
     
   
-    技能、能力、品味、心态
+    常识、技能、能力、品味、心态
   
 
     
@@ -627,6 +627,8 @@
       
         
           
+        
+      
         
       
         
@@ -724,6 +726,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../general/taste-workshop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    品味刻意训练工坊
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../general/collaboration/" class="md-nav__link">
         
   
@@ -759,7 +789,7 @@
   <span class="md-ellipsis">
     
   
-    读博与人生
+    读博、抗压与人生
   
 
     
@@ -1125,10 +1155,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#核心观点" class="md-nav__link">
+  <a href="#第一原则以最快速度减少不确定性" class="md-nav__link">
     <span class="md-ellipsis">
       
-        核心观点
+        第一原则：以最快速度减少不确定性
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#把实验变成可控工程避开静默-bug与无效调参" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        把实验变成可控工程：避开「静默 Bug」与无效调参
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#对待结果的心态先当每一个好消息都是-bug" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        对待结果的心态：先当每一个好消息都是 Bug
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#数据科学与系统方向的特别提醒" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数据科学与系统方向的特别提醒
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#配齐现代-cs-科研工程底座别在-l2-技能上反复失血" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        配齐现代 CS 科研工程底座（别在 L2 技能上反复失血）
       
     </span>
   </a>
@@ -1471,10 +1545,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#核心观点" class="md-nav__link">
+  <a href="#第一原则以最快速度减少不确定性" class="md-nav__link">
     <span class="md-ellipsis">
       
-        核心观点
+        第一原则：以最快速度减少不确定性
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#把实验变成可控工程避开静默-bug与无效调参" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        把实验变成可控工程：避开「静默 Bug」与无效调参
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#对待结果的心态先当每一个好消息都是-bug" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        对待结果的心态：先当每一个好消息都是 Bug
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#数据科学与系统方向的特别提醒" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数据科学与系统方向的特别提醒
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#配齐现代-cs-科研工程底座别在-l2-技能上反复失血" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        配齐现代 CS 科研工程底座（别在 L2 技能上反复失血）
       
     </span>
   </a>
@@ -1526,22 +1644,52 @@
 
 
 <h1 id="第-3-章-实验与工程">第 3 章 实验与工程<a class="headerlink" href="#第-3-章-实验与工程" title="Permanent link">&para;</a></h1>
-<p>实验的目的是以最快的速度减少不确定性，而不是把数字调高。新手最常见的浪费，是先花几周把完整系统搭好，才发现核心假设不成立。</p>
-<h2 id="核心观点">核心观点<a class="headerlink" href="#核心观点" title="Permanent link">&para;</a></h2>
+<p>新手做实验最常见、也最令人崩溃的场景是这样的：冒出一个很兴奋的想法，于是埋头写了两周优雅的模块化代码，把数据管道、新模块、可视化脚本全搭齐，满怀期待地往 GPU 集群上一扔——跑了三天出来一个数字，居然比基线还低 1.2%。此时代码里已经改了七八个地方，完全不知道是写出了 Bug、超参没调好，还是核心假设本来就是错的。</p>
+<p>这个坑几乎每个人都会踩一次，根源在于对实验目的的误解：<strong>实验的目的不是「把数字刷高」，而是以最快的速度减少不确定性。</strong> 调高数字只是最后 20% 的收尾工作；前面 80% 的时间，你都在像侦探一样排除错误解释。</p>
+<h2 id="第一原则以最快速度减少不确定性">第一原则：以最快速度减少不确定性<a class="headerlink" href="#第一原则以最快速度减少不确定性" title="Permanent link">&para;</a></h2>
+<p>Jacob Steinhardt 在《Research as a Stochastic Decision Process》里算过一笔极清醒的账（<a href="https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html">来源</a>）。假设一个研究项目必须同时通过 A、B、C 三个环节才算成功，只要任意一个失败，整条路就得推倒重来。</p>
+<p>人的本能是先挑最有把握、最舒服的环节做（比如先搭漂亮的训练框架、先整理数据集、先写好评测脚本），因为能立刻带来「我在推进」的心理安慰。Steinhardt 指出这恰恰是最慢的策略——<strong>最优策略是优先做「单位时间内最可能证伪整个项目、信息获取率最高」的那一步。</strong></p>
+<p>他自己亲历过这个转变：在采用这套方法前，他有一年多几乎没有实质突破；切换为「先验证最危险假设」后，他平均每四个月就能扎实推进完一个研究项目。</p>
+<p>落到日常实操里，就是彭思达总结的<strong>从简单到真实</strong>的迭代节奏（<a href="https://pengsida.net/games003/GAMES003_files/week_1.pdf">来源</a>）：</p>
+<ol>
+<li><strong>先做最粗糙的最小验证（1 到 2 天）</strong>：别写漂亮架构，能用小数据集、玩具数据或 50 行脚本把核心假设先测一遍，就绝不先上全量集群；</li>
+<li><strong>把改进想法当成梯度下降（SGD）</strong>：每次小实验的结果和预期之间的差距，就是指导你下一步该往哪改的「梯度」；</li>
+<li><strong>只有核心假设在小尺度站稳了，再投入精力做全量训练、工程打磨和多基准扩展</strong>。</li>
+</ol>
+<p>如果你发现自己总在「反复修改方案文档」和「犹豫要不要改方向」之间打转，请立刻套用 <a href="../../../general/taste-workshop/#workshop-48h">品味刻意训练工坊中的 48 小时证伪日志</a>，逼自己在两天内拿到真实世界的一手反馈。</p>
+<h2 id="把实验变成可控工程避开静默-bug与无效调参">把实验变成可控工程：避开「静默 Bug」与无效调参<a class="headerlink" href="#把实验变成可控工程避开静默-bug与无效调参" title="Permanent link">&para;</a></h2>
+<p>深度学习、大规模系统和数据管道都有一个共同的噩梦：<strong>静默失败（Silent Failure）</strong>——代码没有报任何语法错误，程序欢快地跑完了十几个 epoch，但里面藏着一个维度广播错位、标签对齐偏移或验证集泄露，让结果毫无意义。</p>
+<p>Andrej Karpathy 在经典长文《A Recipe for Training Neural Networks》里给出一套几乎所有实证 AI 研究者都背过的防坑顺序（<a href="https://karpathy.github.io/2019/04/25/recipe/">来源</a>）：</p>
+<ol>
+<li><strong>与数据融为一体（Become one with the data）</strong>：在写第一行模型代码之前，先亲眼检查几十条原始样本、标签分布、异常值和边界情况。无数看似深奥的模型不收敛，根源只是数据读取写反了通道或存在脏标注。</li>
+<li><strong>搭通最简端到端骨架</strong>：先用一个极简模型（甚至线性基线）把数据加载 → 训练 → 评测整条管道跑通，确认初始 loss 接近理论随机猜测值（例如 10 分类交叉熵初始应在 <code>ln(10) ≈ 2.30</code> 左右）。</li>
+<li><strong>在小样本上故意过拟合</strong>：只取 1 个 batch 或几十条样本，关掉正则化，看模型能不能把训练 loss 压到接近 0。连几十条样本都背不下来，绝对不要往全量数据上扔算力——代码一定有 Bug。</li>
+<li><strong>先加正则化保泛化，再系统调参，最后才榨取极致性能</strong>：需要更细致的超参搜索纪律时，可以参考 Google Research 开源的《<a href="https://github.com/google-research/tuning_playbook">Deep Learning Tuning Playbook</a>》。</li>
+</ol>
+<p>排查失败时，请记住 MIT 教授 Bill Freeman 的金句：<strong>「别来告诉我『它不 work』，复杂系统在没修好之前本来就不 work。」</strong>（<a href="https://people.csail.mit.edu/billf/publications/How_To_Do_Research.pdf">来源</a>）。合格的排查汇报长这样：<strong>一次只改一个变量</strong>，逐步二分定位断裂点——「A 步正常，因为输入 X 得到了预期输出 Y；B 步开始异常，我已经排除了 W 和 Z 两个原因。」</p>
+<h2 id="对待结果的心态先当每一个好消息都是-bug">对待结果的心态：先当每一个好消息都是 Bug<a class="headerlink" href="#对待结果的心态先当每一个好消息都是-bug" title="Permanent link">&para;</a></h2>
+<p>Neel Nanda 把实验验证阶段的核心心态叫做「<strong>先假设它错了</strong>」：凡是看起来好得令人兴奋的结果，大概率先藏着一个数据泄露、评测脚本写错或者基线没对齐的乌龙（<a href="https://www.greaterwrong.com/posts/jP9KDyMkchuv6tHwm/how-to-become-a-mechanistic-interpretability-researcher">来源</a>）。<strong>做你自己最严厉的审稿人</strong>，在发给导师报喜之前，先花半小时千方百计试图证伪这个好结果——如果怎么都挑不出毛病，它才是真金白银的突破。</p>
+<p>同时，每次真正涨点之后，必须回答 Lipton 和 Steinhardt 在《Troubling Trends in ML Scholarship》中拷问的核心问题：<strong>性能提升到底来自哪里？</strong>（<a href="https://queue.acm.org/detail.cfm?id=3328534">来源</a>）。这就是<strong>消融实验（Ablation Study）</strong>存在的意义：逐个拆掉你新增的组件、保持总计算量与超参预算公平，证明确实是你声称的核心机制带来了收益，而不是因为顺带多训练了 20% 步数或调了一个更好的学习率。</p>
+<h2 id="数据科学与系统方向的特别提醒">数据科学与系统方向的特别提醒<a class="headerlink" href="#数据科学与系统方向的特别提醒" title="Permanent link">&para;</a></h2>
+<p>如果你做的是 <strong>Data Science / 数据挖掘 / CS Systems / MLSys</strong>，除了上述通用纪律，还要特别警惕两件事：</p>
 <ul>
-<li><strong>先做信息量最大的一步。</strong> Steinhardt 把科研当成随机决策过程，结论是要「以最快的速度减少不确定性」：不是从易到难，而是先做最可能失败、又最快能验证的部分。他说采用这个方法前一年多没什么进展，之后平均四个月完成一个项目（<a href="https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html">来源</a>）。</li>
-<li><strong>从简单数据到真实数据。</strong> 彭思达的流程是：先设计简单实验快速验证解法正确，再在简单数据上改进，最后才在真实数据上调好。他把改进想法的过程比作 SGD：实验结果和目标的差距就是「梯度」（<a href="https://pengsida.net/games003/GAMES003_files/week_1.pdf">来源</a>）。</li>
-<li><strong>「不 work」不是汇报。</strong> Bill Freeman 说过：别告诉我「它不行」，它当然不行（<a href="https://people.csail.mit.edu/billf/publications/How_To_Do_Research.pdf">来源</a>）。要说清你做了哪些步骤来缩小问题范围。</li>
-<li><strong>每个结果都先当成假的。</strong> Neel Nanda 的「理解心态」是：越令人兴奋的结果越可能是错的，你要是自己最严厉的批评者（<a href="https://www.greaterwrong.com/posts/jP9KDyMkchuv6tHwm/how-to-become-a-mechanistic-interpretability-researcher">来源</a>）。</li>
-<li><strong>说清楚涨点从哪来。</strong> Lipton 和 Steinhardt 的《Troubling Trends in ML Scholarship》列了几种常见问题，其中之一就是说不清性能提升的真正来源（<a href="https://queue.acm.org/detail.cfm?id=3328534">来源</a>）。消融实验就是为此而做的。</li>
-<li><strong>训练有方法论。</strong> 神经网络调不好时，先读 Karpathy 的 <a href="https://karpathy.github.io/2019/04/25/recipe/">A Recipe for Training Neural Networks</a> 和 Google 的 <a href="https://github.com/google-research/tuning_playbook">Deep Learning Tuning Playbook</a>，它们把「调参」变成可重复的流程。</li>
-<li><strong>每天记研究笔记。</strong> Schulman 建议把想法、实验、图和结果都记在同一个地方（<a href="http://joschu.net/blog/opinionated-guide-ml-research.html">来源</a>）。两周后你一定会忘记某个结果是怎么来的。</li>
+<li><strong>别忽视「非建模阶段」的 80% 真实工作</strong>：斯坦福统计大师 David Donoho 在《50 Years of Data Science》里把数据科学分为数据探索、数据清洗与转换、计算环境、建模、可视化和可复现工作流六大板块（<a href="https://www.tandfonline.com/doi/full/10.1080/10618600.2017.1384734">来源</a>）。很多时候，决定模型上限的不是换一个更花哨的网络，而是把脏数据、分布偏移和标签噪声彻底摸清。</li>
+<li><strong>系统评测必须贴近真实端到端负载</strong>：不要只拿人为构造的合成微基准（Micro-benchmark）宣布「提速 10 倍」，审稿人和真实用户关心的是在真实训练/查询/服务负载下，端到端的延迟、吞吐、内存占用与容错表现如何，以及你是否对比了足够强的工程基线。</li>
+</ul>
+<h2 id="配齐现代-cs-科研工程底座别在-l2-技能上反复失血">配齐现代 CS 科研工程底座（别在 L2 技能上反复失血）<a class="headerlink" href="#配齐现代-cs-科研工程底座别在-l2-技能上反复失血" title="Permanent link">&para;</a></h2>
+<p>如果每次跑实验都要手动复制文件夹、改 <code>main_v3_final_really_final.py</code>、或者两周后找不到某张图是哪次 commit 跑出来的，你的心力和时间会被无意义地消耗殆尽。以下是经过检验的最小可复现工程习惯：</p>
+<ul>
+<li><strong>补齐工具基础课</strong>：还不熟 Shell、远程 SSH/tmux、Git 分支管理、调试与性能分析（Profiling）的同学，强烈建议花两个周末把 MIT 的《<a href="https://missing.csail.mit.edu/">The Missing Semester of Your CS Education</a>》过一遍，一劳永逸。</li>
+<li><strong>代码与配置解耦</strong>：用 Git 管代码，每次正式实验记录当时的 <code>git commit hash</code>、完整配置文件（YAML / Hydra）、随机种子与依赖版本（<code>conda</code> / <code>uv</code> / Docker）。</li>
+<li><strong>自动记录曲线与日志</strong>：使用 <a href="https://wandb.ai/">Weights &amp; Biases（WandB）</a>、TensorBoard 或开源替代品统一记录 loss、评测指标与样例可视化，绝不靠截屏存终端输出。</li>
+<li><strong>每天写研究笔记（Lab Notebook）</strong>：John Schulman 建议把每天的想法、实验参数、图表、失败原因和结论按时间顺序记在同一个文档里（<a href="http://joschu.net/blog/opinionated-guide-ml-research.html">来源</a>）。两周后你一定会忘记当初为什么放弃方案 B——笔记就是写论文和打 Rebuttal 时的弹药库。</li>
+<li><strong>尽早对照投稿检查表</strong>：不要等到截稿前一天才看 <a href="https://neurips.cc/Conferences/2022/PaperInformation/PaperChecklist">NeurIPS Paper Checklist</a>（含随机种子、方差/误差条、算力消耗、代码与数据说明），从做实验第一周就把这些记录自动化。</li>
 </ul>
 <h2 id="练习">练习<a class="headerlink" href="#练习" title="Permanent link">&para;</a></h2>
 <ul class="task-list">
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 在本方向挑一个有代码的工作，把结果复现到接近原文，记录所有和原文不一致的地方</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 动手前写下你的项目最可能失败的三个环节，先用一两天验证最危险的那个</li>
-<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 开一个实验日志，每次实验记下「假设、配置、结果、结论」四项</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>完整复现一个官方基线</strong>：在本方向挑一篇带开源代码的近期工作，独立配好环境把核心结果复现到接近原文数字，并把所有与原文不一致的细节（版本、超参、硬件差异）记进笔记。</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>先攻最危险的一步</strong>：写下你当前课题最可能让整件事推倒重来的三个风险点，挑出最危险、又最快能测的那一个，设计一个 48 小时内能跑完的最小实验去验证它。</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> <strong>启动一份结构化实验日志</strong>：从下一次实验开始，每条记录固定写四项——<strong>假设（测什么）、配置（commit 与关键超参）、结果（数字 + 亲眼看过的错例）、结论（改变了我什么决定）</strong>，连续坚持两周。</li>
 </ul>
 
 
@@ -1618,7 +1766,7 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 许可，引用的外部资料版权归原作者所有。
+      本站原创内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 开源许可，引用的外部资料版权归原作者所有。
     </div>
   
   
@@ -1654,11 +1802,13 @@
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
     
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.action.edit", "content.action.view", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "navigation.instant.progress", "toc.follow", "search.suggest", "search.highlight", "content.action.edit", "content.action.view", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
