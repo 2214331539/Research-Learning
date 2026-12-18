@@ -1,16 +1,16 @@
-/* Subtle product-doc UX refinements (navigation.instant compatible) */
+/* Minimal search placeholder polish (compatible with navigation.instant) */
 (function () {
-  function refineSearchPlaceholder() {
+  function refineSearch() {
     var input = document.querySelector(".md-search__input");
-    if (input && !input.dataset.rlEnhanced) {
-      input.setAttribute("placeholder", "搜索文档…  ( / )");
-      input.dataset.rlEnhanced = "1";
+    if (input && !input.dataset.rlReady) {
+      input.setAttribute("placeholder", "搜索文档…");
+      input.dataset.rlReady = "1";
     }
   }
 
   if (typeof document$ !== "undefined") {
-    document$.subscribe(refineSearchPlaceholder);
+    document$.subscribe(refineSearch);
   } else {
-    document.addEventListener("DOMContentLoaded", refineSearchPlaceholder);
+    document.addEventListener("DOMContentLoaded", refineSearch);
   }
 })();
