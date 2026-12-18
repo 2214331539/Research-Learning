@@ -1,9 +1,9 @@
 <div class="rl-hero" markdown="1">
-<span class="rl-kicker">OPEN-SOURCE RESEARCH HANDBOOK · CC BY-SA 4.0 · CS / AI / DATA</span>
+<div class="rl-kicker">OPEN-SOURCE RESEARCH HANDBOOK · CC BY-SA 4.0 · CS / AI / DATA</div>
 
 # Research 自救指南 { .rl-hero-title }
 
-一份由社区共建的开源科研入门与 **Research Taste（科研品味）** 培养手册。在导师给题之前，帮你把科研这件事的全貌看清——从学术常识与工程基本功，到选题、实验、写作、品味训练，以及如何在漫长的不确定性里稳住心神。{ .rl-hero-lead }
+<p class="rl-hero-lead">一份由社区共建的开源科研入门与 <strong>Research Taste（科研品味）</strong> 培养手册。在导师给题之前，帮你把科研这件事的全貌看清——从学术常识与工程基本功，到选题、实验、写作、品味训练，以及如何在漫长的不确定性里稳住心神。</p>
 
 <div class="rl-actions" markdown="1">
 [从总框架开始阅读 →](framework/index.md){ .rl-btn-primary }
