@@ -1,7 +1,7 @@
 site_name: Research 自救指南
 site_description: 一份由社区共建的开源科研入门与品味培养指南：先给出认识科研的框架，再按学科填充内容。
 site_url: https://2214331539.github.io/Research-Learning/
-repo_name: 2214331539/Research-Learning
+repo_name: Research-Learning
 repo_url: https://github.com/2214331539/Research-Learning
 edit_uri: edit/main/docs/
 copyright: 原创内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 开源许可 · 外部资料版权归原作者所有
@@ -15,7 +15,6 @@ theme:
   features:
     - navigation.sections
     - navigation.expand
-    - navigation.indexes
     - navigation.path
     - navigation.top
     - navigation.footer
@@ -34,14 +33,14 @@ theme:
       accent: custom
       toggle:
         icon: material/weather-night
-        name: 切换到深炭抹灰模式
+        name: 切换到深色模式
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: custom
       accent: custom
       toggle:
         icon: material/weather-sunny
-        name: 切换到暖白抹灰模式
+        name: 切换到浅色模式
   icon:
     repo: fontawesome/brands/github
 
@@ -108,7 +107,7 @@ nav:
   - 学科篇:
       - 学科总览: fields/index.md
       - CS / AI / Data:
-          - fields/cs-ai/index.md
+          - 导览与三重研究文化: fields/cs-ai/index.md
           - 第 0 章 学术世界常识: fields/cs-ai/00-academic-basics.md
           - 第 1 章 读论文: fields/cs-ai/01-reading-papers.md
           - 第 2 章 选题与研究问题: fields/cs-ai/02-research-questions.md
