@@ -1,11 +1,34 @@
 /* 表格不强制撑满，长表格可横向滚动 */
 .md-typeset table:not([class]) {
-  font-size: 0.72rem;
+  font-size: 0.76rem;
 }
 .md-typeset table:not([class]) th {
   white-space: nowrap;
 }
-/* 中文正文行高稍大，阅读更舒适 */
+
+/* 中文正文行高与段落间距更舒适 */
 .md-typeset {
-  line-height: 1.75;
+  line-height: 1.8;
+}
+.md-typeset p {
+  margin-bottom: 1.05em;
+}
+
+/* 首页与章节卡片网格微调 */
+.md-typeset .grid.cards > ul > li {
+  border-radius: 0.5rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  transform: translateY(-2px);
+}
+
+/* 引用块视觉更干净 */
+.md-typeset blockquote {
+  border-left-width: 0.22rem;
+}
+
+/* Mermaid 图表居中 */
+.md-typeset .mermaid {
+  text-align: center;
 }

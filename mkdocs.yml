@@ -1,10 +1,10 @@
 site_name: Research 自救指南
-site_description: 一份由社区共建的科研入门指南：先给出认识科研的框架，再按学科填充内容。
+site_description: 一份由社区共建的开源科研入门与品味培养指南：先给出认识科研的框架，再按学科填充内容。
 site_url: https://2214331539.github.io/Research-Learning/
 repo_name: Research-Learning
 repo_url: https://github.com/2214331539/Research-Learning
 edit_uri: edit/main/docs/
-copyright: 内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 许可，引用的外部资料版权归原作者所有。
+copyright: 本站原创内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 开源许可，引用的外部资料版权归原作者所有。
 
 theme:
   name: material
@@ -16,6 +16,7 @@ theme:
     - navigation.top
     - navigation.footer
     - navigation.instant
+    - navigation.instant.progress
     - toc.follow
     - search.suggest
     - search.highlight
@@ -56,8 +57,13 @@ markdown_extensions:
         kwds:
           case: lower
   - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.tasklist:
       custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
@@ -86,13 +92,14 @@ nav:
       - 本书使用指南: how-to-use.md
   - 总框架:
       - framework/index.md
-      - 技能、能力、品味、心态: framework/skills-and-taste.md
+      - 常识、技能、能力、品味、心态: framework/skills-and-taste.md
       - 章节地图: framework/roadmap.md
   - 通用篇:
       - general/index.md
       - 科研品味: general/taste.md
+      - 品味刻意训练工坊: general/taste-workshop.md
       - 与导师和合作者协作: general/collaboration.md
-      - 读博与人生: general/phd-and-life.md
+      - 读博、抗压与人生: general/phd-and-life.md
   - 学科篇:
       - fields/index.md
       - CS / AI / Data:
