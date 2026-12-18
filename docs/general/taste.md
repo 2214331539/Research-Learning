@@ -81,7 +81,7 @@ Zachary Lipton 和 Jacob Steinhardt 在名篇《Troubling Trends in Machine Lear
 
 读懂这一章只是起点。为了让品味真正长在你身上，我们把四套高密度的刻意训练法（**论文尸检 Film Study、3–5 年论文存活率追踪、OpenReview 盲审校准、48 小时低成本证伪日志**）单独做成了可复制模板：
 
-👉 **下一步马上动手：[进入品味刻意训练工坊 →](taste-workshop.md)**
+**下一步马上动手：[进入品味刻意训练工坊 →](taste-workshop.md)**
 
 你也可以今天先做这三个轻量化练习：
 

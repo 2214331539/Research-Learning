@@ -1,18 +1,22 @@
 site_name: Research 自救指南
 site_description: 一份由社区共建的开源科研入门与品味培养指南：先给出认识科研的框架，再按学科填充内容。
 site_url: https://2214331539.github.io/Research-Learning/
-repo_name: Research-Learning
+repo_name: 2214331539/Research-Learning
 repo_url: https://github.com/2214331539/Research-Learning
 edit_uri: edit/main/docs/
-copyright: 本站原创内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 开源许可，引用的外部资料版权归原作者所有。
+copyright: 原创内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 开源许可 · 外部资料版权归原作者所有
 
 theme:
   name: material
   language: zh
+  font: false
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
   features:
-    - navigation.tabs
     - navigation.sections
+    - navigation.expand
     - navigation.indexes
+    - navigation.path
     - navigation.top
     - navigation.footer
     - navigation.instant
@@ -26,18 +30,18 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
-        name: 切换到深色模式
+        name: 切换到深炭抹灰模式
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
-        name: 切换到浅色模式
+        name: 切换到暖白抹灰模式
   icon:
     repo: fontawesome/brands/github
 
@@ -57,9 +61,6 @@ markdown_extensions:
         kwds:
           case: lower
   - pymdownx.details
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.tabbed:
@@ -73,7 +74,11 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/editorial.js
+
 extra:
+  generator: false
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/2214331539/Research-Learning
@@ -87,21 +92,21 @@ validation:
     anchors: warn
 
 nav:
-  - 首页:
+  - 开始阅读:
       - 前言: index.md
       - 本书使用指南: how-to-use.md
   - 总框架:
-      - framework/index.md
+      - 科研的四层结构: framework/index.md
       - 常识、技能、能力、品味、心态: framework/skills-and-taste.md
       - 章节地图: framework/roadmap.md
   - 通用篇:
-      - general/index.md
+      - 通用篇导览: general/index.md
       - 科研品味: general/taste.md
       - 品味刻意训练工坊: general/taste-workshop.md
       - 与导师和合作者协作: general/collaboration.md
       - 读博、抗压与人生: general/phd-and-life.md
   - 学科篇:
-      - fields/index.md
+      - 学科总览: fields/index.md
       - CS / AI / Data:
           - fields/cs-ai/index.md
           - 第 0 章 学术世界常识: fields/cs-ai/00-academic-basics.md
@@ -116,6 +121,6 @@ nav:
       - 物理（招募中）: fields/physics/index.md
       # >>> new-field-marker：scripts/new_field.py 会把新学科插到这一行之上，请勿删除
   - 参与贡献:
-      - contribute/index.md
+      - 开源规则与贡献指南: contribute/index.md
       - 写作规范: contribute/style-guide.md
       - 新增一个学科: contribute/new-field.md
