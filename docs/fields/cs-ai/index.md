@@ -4,13 +4,13 @@
 
 | 章 | 内容 |
 | --- | --- |
-| [第 0 章 学术世界常识](00-academic-basics.md) | 会议与期刊、CCF 目录、CSRankings、arXiv、OpenReview、审稿流程、作者顺序 |
-| [第 1 章 读论文](01-reading-papers.md) | 三遍阅读法、建立领域地图 |
-| [第 2 章 选题与研究问题](02-research-questions.md) | 目标驱动、重要性与切入点、bit flip |
+| [第 0 章 学术世界常识](00-academic-basics.md) | 会议与期刊、CCF 目录、CSRankings、子领域顶会速查、审稿流程、作者顺序 |
+| [第 1 章 读论文](01-reading-papers.md) | 三遍阅读法、建立领域地图、检索与文献管理工具 |
+| [第 2 章 选题与研究问题](02-research-questions.md) | 问题的三个入口、ResNet 和 NLI 基准两个案例、bit flip |
 | [研究问题七格表](02a-seven-grid.md) | 把一个研究问题拆成七个必须回答的问题，附完整示例 |
-| [第 3 章 实验与工程](03-experiments.md) | 先做信息量最大的一步、复现、调参、实验记录 |
-| [第 4 章 写作、投稿与审稿](04-writing.md) | 先写再做、一篇一个核心想法、图 1、rebuttal |
-| [精选资料库](resources.md) | 约 30 份被广泛推荐的文章、课程和指南 |
+| [第 3 章 实验与工程](03-experiments.md) | 先做信息量最大的一步、调参方法论、可复现性习惯 |
+| [第 4 章 写作、投稿与审稿](04-writing.md) | 先写再做、一篇一个核心想法、图 1、rebuttal 实操、投稿前检查 |
+| [精选资料库](resources.md) | 约 35 份被广泛推荐的文章、课程和指南 |
 
 **维护者：** [@2214331539](https://github.com/2214331539)
 

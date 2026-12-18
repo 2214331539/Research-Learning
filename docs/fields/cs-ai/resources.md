@@ -23,6 +23,7 @@
 | [CCF 推荐会议和期刊目录](https://www.ccf.org.cn/Academic_Evaluation/By_category/) | 中国计算机学会 | 目录 | 国内评价体系的基准 |
 | [CSRankings](https://csrankings.org/) | Emery Berger | 网站 | 查各领域顶会、找活跃的组 |
 | [NeurIPS 审稿指南](https://neurips.cc/Conferences/2025/ReviewerGuidelines) | NeurIPS | 官方文档 | 了解审稿流程和审稿人的标准 |
+| [CCF Deadlines](https://github.com/ccfddl/ccf-deadlines) | CCFDDL 社区 | 网站 + 仓库 | 按 CCF 目录汇总会议截稿时间，自动换算时区 |
 
 ## 第 1 章：读论文
 
@@ -42,6 +43,9 @@
 | [A Recipe for Training Neural Networks](https://karpathy.github.io/2019/04/25/recipe/) | Andrej Karpathy | 文章 | 训练模型的系统流程 |
 | [Deep Learning Tuning Playbook](https://github.com/google-research/tuning_playbook) | Google Research | GitHub 文档 | 调参和实验设计的可复用方法 |
 | [Troubling Trends in ML Scholarship](https://queue.acm.org/detail.cfm?id=3328534) | Lipton、Steinhardt | 文章 | 一份「不要这样做」的清单 |
+| [NeurIPS Paper Checklist](https://neurips.cc/Conferences/2022/PaperInformation/PaperChecklist) | NeurIPS | 官方文档 | 投稿必填的检查表，最好在做实验时就对照 |
+| [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) | He 等 | 论文（案例） | 从一个反常现象推出方法的范例，见第 2 章 |
+| [Annotation Artifacts in NLI Data](https://arxiv.org/abs/1803.02324) | Gururangan 等 | 论文（案例） | 用简单基线揭穿基准的范例，见第 2 章 |
 
 ## 第 4 章：写作与审稿
 
@@ -49,6 +53,7 @@
 | --- | --- | --- | --- |
 | [How to Write a Great Research Paper](https://www.microsoft.com/en-us/research/?p=186470)（必读） | Simon Peyton Jones | 讲座 + 幻灯片 | 写作入门的经典，七条建议 |
 | [How to write a paper that looks like a good one](https://threadreaderapp.com/thread/1437443017510621185) | 黄嘉斌 | 推文串 | 图 1、排版和视觉印象 |
+| [How we write rebuttals](https://deviparikh.substack.com/p/how-we-write-rebuttals-dc84742fece1) | Parikh、Batra、Lee | 文章 | AI 顶会 rebuttal 的完整流程 |
 | [如何以初学者角度写好国际学术论文](https://cloud.tencent.com/developer/article/1603851) | 赵鑫 | 讲座整理 | 中文写作常见错误逻辑 |
 | [机器学习科研的十年](https://www.qbitai.com/2019/07/5390.html) | 陈天奇 | 文章 | 从本科到博士的中文经历分享 |
 

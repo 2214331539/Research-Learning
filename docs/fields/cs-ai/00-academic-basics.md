@@ -11,6 +11,22 @@ CS 和 AI 以会议为主，这和大多数学科不同。顶会论文经过严�
 - **审稿流程。** 以 NeurIPS 为例，流程是投稿、审稿人写意见、作者 rebuttal、审稿人与作者讨论、审稿人与 AC 讨论、写 meta-review、最后通知结果（[来源](https://neurips.cc/Conferences/2022/ReviewerGuidelines)）。大多数 AI 顶会是双盲评审。
 - **作者顺序。** CS 实验类论文里，一作通常是做了主要工作的人，最后一位常是导师，星号标注共同一作。理论方向常按字母排序。合作前把署名说清楚，可以避免很多不愉快。
 
+## 子领域顶会速查
+
+下表按 [CSRankings](https://csrankings.org/) 的分类整理了 AI 相关子领域的顶会。CSRankings 只收录每个领域最挑剔的会议，所以这张表偏严；CCF A 类的范围更宽。
+
+| 子领域 | 顶会 |
+| --- | --- |
+| 人工智能 | AAAI、IJCAI |
+| 计算机视觉 | CVPR、ICCV、ECCV |
+| 机器学习与数据挖掘 | ICML、NeurIPS、ICLR、KDD |
+| 自然语言处理 | ACL、EMNLP、NAACL |
+| Web 与信息检索 | SIGIR、WWW |
+
+各会议的截稿时间每年都会变，不要凭印象。社区维护的 [CCF Deadlines](https://github.com/ccfddl/ccf-deadlines) 按 CCF 目录汇总了截稿时间，并自动换算时区，用来规划投稿节奏很方便。最终仍以会议官网为准。
+
+一个节奏上的直觉：AI 顶会的截稿分布在全年，一个项目被拒后往往几个月内就有下一个合适的会可以改投。规划项目时，先在日历上标出未来一年可投的两三个会。
+
 ## 练习
 
 - [ ] 在 CSRankings 上找到你的子领域，记下它列出的 3 到 4 个顶会和它们一年的截稿时间

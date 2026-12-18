@@ -12,6 +12,19 @@
 - **审稿是最好的写作课。** 读 NeurIPS 的审稿指南，你会发现审稿人被要求对「缺乏创新」之类的批评给出具体文献（[来源](https://neurips.cc/Conferences/2026/EvaluationsDatasetsExtendedReviewerGuidelines)）。rebuttal 时也要用同样的标准：具体、有证据、不带情绪。
 - **被拒是常态。** 顶会接收率普遍不高，审稿也有很大随机性，好论文被拒一两次很普遍。把审稿意见当作免费的专家反馈，改完再投。
 
+## Rebuttal 实操
+
+- **写给 AC 看，而不只是写给审稿人。** Parikh、Batra 和 Lee 的核心原则是：rebuttal 要周全、直接、让审稿人和领域主席容易看懂。他们把它比作辩论赛，说服对手固然好，但更重要的是说服最终做决定的评委（[来源](https://deviparikh.substack.com/p/how-we-write-rebuttals-dc84742fece1)）。
+- **先汇总，再动笔。** 把所有审稿意见拆成一条条问题，合并同类项，按重要性排序，和合作者在表格里商量好每条怎么回应，再写草稿（[来源](https://deviparikh.substack.com/p/how-we-write-rebuttals-dc84742fece1)）。
+- **对 rebuttal 的作用要有合理预期。** 一位研究者在 CACM 上的文章引用研究指出，在五个近年会议里，只有约 1% 到 4.4% 的论文因 rebuttal 而结果变好（[来源](https://cacm.acm.org/?p=563985)）。认真写，但不要把全部希望押在它上面，更重要的是把审稿意见用到下一版里。
+
+## 投稿前检查
+
+- [ ] 用会议官方模板写作，[Overleaf](https://www.overleaf.com/) 上通常能直接找到
+- [ ] 读一遍会议的 Call for Papers，确认页数限制、匿名要求和挂 arXiv 的规定，各会规定不同
+- [ ] 按会议的论文检查表（如 NeurIPS checklist）逐条核对
+- [ ] 截稿前至少留三天给合作者通读，留一天处理格式和补充材料
+
 ## 练习
 
 - [ ] 在做实验之前，先写一页引言和贡献列表，每个月更新一次

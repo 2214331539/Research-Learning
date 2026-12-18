@@ -11,6 +11,19 @@
 - **教科书和论文一样重要。** 把一两本基础教材从头读完，后面读论文会快很多。Schulman 也建议把你喜欢的论文里的模型和算法自己重新实现一遍（[来源](http://joschu.net/blog/opinionated-guide-ml-research.html)）。
 - **先想再查。** 刘洋在分享中提到要先独立思考，再查文献相互印证（[来源](https://nlp.csai.tsinghua.edu.cn/~ly/talks/cwmt14_tut.pdf)）。一直只读不想，容易被别人的思路锁住。
 
+## 工具
+
+| 用途 | 工具 | 说明 |
+| --- | --- | --- |
+| 检索 | [Google Scholar](https://scholar.google.com/)、[Semantic Scholar](https://www.semanticscholar.org/) | 查论文、看被引和引用，Semantic Scholar 可以按高影响力引用筛选 |
+| 追溯脉络 | [Connected Papers](https://www.connectedpapers.com/) | 以一篇论文为中心画出相关论文的关系图，适合找里程碑和后续工作 |
+| 跟进新论文 | [arXiv](https://arxiv.org/)、[Hugging Face Papers](https://huggingface.co/papers) | 每天浏览本方向的新预印本 |
+| 管理文献 | [Zotero](https://www.zotero.org/) | 免费开源，浏览器一键收藏，自动生成 BibTeX |
+| 查索引和出处 | [dblp](https://dblp.org/) | CS 论文的权威书目库，查会议版本和作者发表记录 |
+
+!!! note "Papers with Code 已经关闭"
+    很多老教程推荐用 Papers with Code 查各任务的 SOTA 和代码。它已在 2025 年 7 月被 Meta 关闭，域名转向了 Hugging Face 的 Trending Papers，原有的排行榜没有保留下来（[来源](https://codesota.com/papers-with-code)）。
+
 ## 练习
 
 - [ ] 用三遍法读 10 篇论文：每篇都做第一遍，只选 2 篇做第三遍
