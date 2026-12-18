@@ -1,0 +1,31 @@
+name: 勘误
+description: 指出内容错误、过时信息或失效链接
+title: "[勘误] "
+labels: ["勘误"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 页面链接
+      description: 出问题的页面地址
+      placeholder: https://2214331539.github.io/Research-Learning/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题是什么
+      description: 请引用出问题的原句，并说明错在哪里
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: 建议怎么改
+      description: 如果是事实错误，请附上能支持你说法的来源链接
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: 你愿意自己提 PR 修改吗？
+      options:
+        - label: 愿意

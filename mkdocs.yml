@@ -1,0 +1,114 @@
+site_name: Research 自救指南
+site_description: 一份由社区共建的科研入门指南：先给出认识科研的框架，再按学科填充内容。
+site_url: https://2214331539.github.io/Research-Learning/
+repo_name: Research-Learning
+repo_url: https://github.com/2214331539/Research-Learning
+edit_uri: edit/main/docs/
+copyright: 内容采用 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">CC BY-SA 4.0</a> 许可，引用的外部资料版权归原作者所有。
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.action.view
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search:
+      separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/2214331539/Research-Learning
+
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+  links:
+    not_found: warn
+    anchors: warn
+
+nav:
+  - 首页:
+      - 前言: index.md
+      - 本书使用指南: how-to-use.md
+  - 总框架:
+      - framework/index.md
+      - 技能、能力、品味、心态: framework/skills-and-taste.md
+      - 章节地图: framework/roadmap.md
+  - 通用篇:
+      - general/index.md
+      - 科研品味: general/taste.md
+      - 与导师和合作者协作: general/collaboration.md
+      - 读博与人生: general/phd-and-life.md
+  - 学科篇:
+      - fields/index.md
+      - CS / AI / Data:
+          - fields/cs-ai/index.md
+          - 第 0 章 学术世界常识: fields/cs-ai/00-academic-basics.md
+          - 第 1 章 读论文: fields/cs-ai/01-reading-papers.md
+          - 第 2 章 选题与研究问题: fields/cs-ai/02-research-questions.md
+          - 研究问题七格表: fields/cs-ai/02a-seven-grid.md
+          - 第 3 章 实验与工程: fields/cs-ai/03-experiments.md
+          - 第 4 章 写作、投稿与审稿: fields/cs-ai/04-writing.md
+          - 精选资料库: fields/cs-ai/resources.md
+      - 生物（招募中）: fields/biology/index.md
+      - 化学（招募中）: fields/chemistry/index.md
+      - 物理（招募中）: fields/physics/index.md
+      # >>> new-field-marker：scripts/new_field.py 会把新学科插到这一行之上，请勿删除
+  - 参与贡献:
+      - contribute/index.md
+      - 写作规范: contribute/style-guide.md
+      - 新增一个学科: contribute/new-field.md

@@ -1,0 +1,37 @@
+name: 认领新学科
+description: 认领一个学科，负责编写它的学科篇
+title: "[认领学科] "
+labels: ["新学科"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢认领！请先阅读 [新增一个学科](https://2214331539.github.io/Research-Learning/contribute/new-field/)。认领后两个月内没有进展，学科会重新开放认领。
+  - type: input
+    id: field
+    attributes:
+      label: 学科名和英文短名
+      placeholder: 例如：生物 / biology
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 覆盖范围
+      description: 打算覆盖哪些方向，不覆盖哪些
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: 你的背景
+      description: 例如所在年级、研究方向、发表或科研经历，方便其他贡献者了解
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: 计划
+      description: 打算先写哪几章，大概什么时候提第一个 PR
+    validations:
+      required: true

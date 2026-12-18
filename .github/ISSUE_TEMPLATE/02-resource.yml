@@ -1,0 +1,53 @@
+name: 资料推荐
+description: 推荐一篇文章、课程、讲座或指南进入资料库
+title: "[资料推荐] "
+labels: ["资料推荐"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: 资料链接
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: 适用学科
+      options:
+        - 所有学科（通用篇）
+        - CS / AI / Data
+        - 生物
+        - 化学
+        - 物理
+        - 其他（在下方说明）
+    validations:
+      required: true
+  - type: input
+    id: chapter
+    attributes:
+      label: 适合哪一章
+      placeholder: 例如：第 1 章 读论文
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么推荐
+      description: 用一两句话说清它最独特的价值，以及和资料库里已有资料相比多了什么
+    validations:
+      required: true
+  - type: checkboxes
+    id: criteria
+    attributes:
+      label: 收录标准自查
+      options:
+        - label: 免费公开可读
+          required: true
+        - label: 作者或资料有公认度
+          required: true
+        - label: 讲的是怎么做研究，而不只是某个技术细节
+          required: true

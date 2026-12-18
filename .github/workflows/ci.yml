@@ -1,0 +1,26 @@
+name: 构建检查
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main, gh-pages]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 严格模式构建（检查失效的内部链接和导航）
+        run: mkdocs build --strict
+      - name: 检查学科模板脚本
+        run: |
+          python scripts/new_field.py test-field 测试学科 --maintainer ci-bot
+          mkdocs build --strict
